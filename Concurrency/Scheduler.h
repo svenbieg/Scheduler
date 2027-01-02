@@ -4,7 +4,7 @@
 
 // Task-management for embedded C++ applications.
 
-// Copyright 2026, Sven Bieg (svenbieg@outlook.de)
+// Copyright 2027, Sven Bieg (svenbieg@outlook.de)
 // https://github.com/svenbieg/Scheduler
 
 #pragma once
